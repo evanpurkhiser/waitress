@@ -19,9 +19,7 @@ interface Props {
 }
 
 const FileIcon = styled((p: Props) => {
-  let type = !p.isDir
-    ? ((p.path.match(/.+\.(.*)$/) || [null, ''])?.[1]?.toLowerCase() ?? '')
-    : 'folder';
+  let type = p.isDir ? 'folder' : (p.path.match(/.+\.(.*)$/)?.[1]?.toLowerCase() ?? '');
 
   type = FILETYPE_ALIASES[type] ?? type;
   type = fileTypes.includes(type) ? type : 'file';
