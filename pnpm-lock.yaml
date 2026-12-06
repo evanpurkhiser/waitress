@@ -3749,8 +3749,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.37.0:
-    resolution: {integrity: sha512-B8wRRkmre4ERucLM/uXx4MOV5cbnOlVAqUst+1+iLKPI0dOgFO28f84ptoQt9HEI537PMzfYa/d+GEPKTRXmYA==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -6734,7 +6734,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.37.0
+      terser: 5.51.4
 
   html-webpack-plugin@5.6.3(webpack@5.104.1):
     dependencies:
@@ -8011,7 +8011,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.3.0
-      terser: 5.37.0
+      terser: 5.51.4
       webpack: 5.104.1(clean-css@5.3.3)(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@5.2.18)(webpack-cli@5.1.4)
     optionalDependencies:
       clean-css: 5.3.3
@@ -8019,7 +8019,7 @@ snapshots:
       html-minifier-terser: 6.1.0
       postcss: 5.2.18
 
-  terser@5.37.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.6
       acorn: 8.19.0
